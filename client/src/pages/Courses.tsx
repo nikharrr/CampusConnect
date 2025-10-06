@@ -30,7 +30,7 @@ export default function Courses() {
     {
       id: "2",
       code: "ENTC502",
-      name: "Wireless Communication",
+      name: "Database Management Systems",
       instructor: "Dr. Snehal Deshmukh",
       attendance: 92,
       assignmentsDue: 1,
@@ -39,7 +39,7 @@ export default function Courses() {
     {
       id: "3",
       code: "ENTC503",
-      name: "Microwave Engineering",
+      name: "VLSI Design",
       instructor: "Dr. Anjali Patil",
       attendance: 78,
       assignmentsDue: 0,
@@ -48,7 +48,7 @@ export default function Courses() {
     {
       id: "4",
       code: "ENTC504",
-      name: "VLSI Design",
+      name: "Microcontrollers",
       instructor: "Dr. Kavita Joshi",
       attendance: 88,
       assignmentsDue: 1,

@@ -26,23 +26,23 @@ export default function Timetable() {
       time: "9:00 AM - 10:00 AM",
       monday: { course: "Digital Signal Processing", code: "ENTC501", room: "Room 301", type: "lecture" },
       wednesday: { course: "Digital Signal Processing", code: "ENTC501", room: "Room 301", type: "lecture" },
-      friday: { course: "Wireless Communication", code: "ENTC502", room: "Room 205", type: "lecture" },
+      friday: { course: "Database Management Systems", code: "ENTC502", room: "Room 205", type: "lecture" },
     },
     {
       time: "10:00 AM - 11:00 AM",
-      tuesday: { course: "Microwave Engineering", code: "ENTC503", room: "Lab 1", type: "lab" },
-      thursday: { course: "VLSI Design", code: "ENTC504", room: "Room 402", type: "lecture" },
-      friday: { course: "Wireless Communication", code: "ENTC502", room: "Lab 2", type: "lab" },
+      tuesday: { course: "VLSI Design", code: "ENTC503", room: "Lab 1", type: "lab" },
+      thursday: { course: "Microcontrollers", code: "ENTC504", room: "Room 402", type: "lecture" },
+      friday: { course: "Database Management Systems", code: "ENTC502", room: "Lab 2", type: "lab" },
     },
     {
       time: "11:00 AM - 12:00 PM",
-      monday: { course: "VLSI Design", code: "ENTC504", room: "Room 402", type: "lecture" },
-      wednesday: { course: "Microwave Engineering", code: "ENTC503", room: "Room 305", type: "lecture" },
+      monday: { course: "Microcontrollers", code: "ENTC504", room: "Room 402", type: "lecture" },
+      wednesday: { course: "VLSI Design", code: "ENTC503", room: "Room 305", type: "lecture" },
     },
     {
       time: "2:00 PM - 3:00 PM",
       tuesday: { course: "Digital Signal Processing", code: "ENTC501", room: "Room 201", type: "tutorial" },
-      thursday: { course: "Wireless Communication", code: "ENTC502", room: "Room 203", type: "tutorial" },
+      thursday: { course: "Database Management Systems", code: "ENTC502", room: "Room 203", type: "tutorial" },
     },
   ]);
 

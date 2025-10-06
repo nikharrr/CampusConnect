@@ -32,9 +32,9 @@ export default function NoticeBoard() {
     },
     {
       id: "2",
-      title: "Guest Lecture on 5G Technology",
-      content: "A guest lecture on 5G Communication Systems and Applications will be conducted by Prof. Rajesh Kulkarni on March 10th at 2:00 PM in Auditorium A.",
-      author: "Dr. Snehal Deshmukh",
+      title: "Guest Lecture on VLSI Design",
+      content: "A guest lecture on Advanced VLSI Design Techniques will be conducted by Prof. Rajesh Kulkarni on March 10th at 2:00 PM in Auditorium A.",
+      author: "Dr. Anjali Patil",
       date: new Date(2025, 2, 5),
       priority: "important",
       pinned: false,

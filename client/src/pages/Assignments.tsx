@@ -30,8 +30,8 @@ export default function Assignments() {
     },
     {
       id: "2",
-      title: "5G Network Project Proposal",
-      course: "Wireless Communication",
+      title: "Database Normalization Assignment",
+      course: "Database Management Systems",
       courseCode: "ENTC502",
       deadline: new Date(2025, 2, 20),
       status: "pending",
@@ -39,8 +39,8 @@ export default function Assignments() {
     },
     {
       id: "3",
-      title: "Microwave Circuit Design",
-      course: "Microwave Engineering",
+      title: "VLSI Circuit Layout Design",
+      course: "VLSI Design",
       courseCode: "ENTC503",
       deadline: new Date(2025, 1, 28),
       status: "submitted",
@@ -49,8 +49,8 @@ export default function Assignments() {
     },
     {
       id: "4",
-      title: "VLSI Layout Design",
-      course: "VLSI Design",
+      title: "8051 Microcontroller Project",
+      course: "Microcontrollers",
       courseCode: "ENTC504",
       deadline: new Date(2025, 1, 20),
       status: "overdue",
