@@ -8,14 +8,14 @@ import { useState } from "react";
 export default function Reports() {
   //todo: remove mock functionality
   const [defaulters] = useState([
-    { id: "1", name: "John Smith", rollNo: "CS2025001", attendance: 68, course: "Advanced Algorithms" },
-    { id: "2", name: "Emily Davis", rollNo: "CS2025045", attendance: 72, course: "Machine Learning" },
+    { id: "1", name: "Shruti Patil", rollNo: "ENTC2025001", attendance: 68, course: "Digital Signal Processing" },
+    { id: "2", name: "Neha Joshi", rollNo: "ENTC2025045", attendance: 72, course: "Wireless Communication" },
   ]);
 
   const [students] = useState([
-    { id: "1", name: "Alice Johnson", rollNo: "CS2025015", cgpa: 8.9, semester: 5 },
-    { id: "2", name: "Bob Williams", rollNo: "CS2025023", cgpa: 8.5, semester: 5 },
-    { id: "3", name: "Carol Brown", rollNo: "CS2025031", cgpa: 9.2, semester: 5 },
+    { id: "1", name: "Priya Kulkarni", rollNo: "ENTC2025015", cgpa: 8.9, semester: 5 },
+    { id: "2", name: "Ananya Deshmukh", rollNo: "ENTC2025023", cgpa: 8.5, semester: 5 },
+    { id: "3", name: "Riddhi Sharma", rollNo: "ENTC2025031", cgpa: 9.2, semester: 5 },
   ]);
 
   const [results] = useState([

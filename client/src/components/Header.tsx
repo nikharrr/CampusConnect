@@ -58,7 +58,7 @@ export default function Header({ onMenuClick }: HeaderProps) {
               <Button variant="ghost" size="icon" data-testid="button-profile-menu">
                 <Avatar className="h-8 w-8">
                   <AvatarFallback className="bg-primary text-primary-foreground text-sm">
-                    AT
+                    AD
                   </AvatarFallback>
                 </Avatar>
               </Button>

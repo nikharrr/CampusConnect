@@ -50,7 +50,7 @@ export default function Dashboard() {
     <div className="p-6 md:p-8 space-y-8">
       <div>
         <h1 className="text-4xl font-bold mb-2" data-testid="text-welcome">Welcome back!</h1>
-        <p className="text-muted-foreground" data-testid="text-semester">Semester 5 • Computer Science Engineering</p>
+        <p className="text-muted-foreground" data-testid="text-semester">Semester 5 • Electronics and Telecommunication Engineering</p>
       </div>
       
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

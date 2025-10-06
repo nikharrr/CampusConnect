@@ -14,16 +14,16 @@ export default function CourseDetail() {
   //todo: remove mock functionality
   const [course] = useState({
     id: courseId,
-    code: "CS501",
-    name: "Advanced Algorithms",
-    instructor: "Dr. Sarah Johnson",
+    code: "ENTC501",
+    name: "Digital Signal Processing",
+    instructor: "Dr. Priya Sharma",
     color: "from-blue-500 to-blue-600",
   });
 
   const [materials] = useState([
-    { id: "1", name: "Lecture 1 - Introduction to Algorithms.pdf", type: "pdf", size: "2.4 MB", date: new Date(2025, 1, 15) },
-    { id: "2", name: "Lecture 2 - Sorting Algorithms.pptx", type: "pptx", size: "1.8 MB", date: new Date(2025, 1, 20) },
-    { id: "3", name: "Assignment 1 - Problem Set.docx", type: "docx", size: "156 KB", date: new Date(2025, 1, 25) },
+    { id: "1", name: "Lecture 1 - Introduction to DSP.pdf", type: "pdf", size: "2.4 MB", date: new Date(2025, 1, 15) },
+    { id: "2", name: "Lecture 2 - Z-Transform and DFT.pptx", type: "pptx", size: "1.8 MB", date: new Date(2025, 1, 20) },
+    { id: "3", name: "Assignment 1 - Filter Design.docx", type: "docx", size: "156 KB", date: new Date(2025, 1, 25) },
   ]);
 
   const [attendance] = useState([
@@ -39,9 +39,9 @@ export default function CourseDetail() {
   ]);
 
   const [syllabus] = useState([
-    { unit: "Unit 1", topic: "Introduction to Algorithms", topics: ["Time Complexity", "Space Complexity", "Asymptotic Notation"] },
-    { unit: "Unit 2", topic: "Sorting and Searching", topics: ["Quick Sort", "Merge Sort", "Binary Search", "Hashing"] },
-    { unit: "Unit 3", topic: "Dynamic Programming", topics: ["Memoization", "Tabulation", "Classic DP Problems"] },
+    { unit: "Unit 1", topic: "Discrete-Time Signals and Systems", topics: ["Signal Classification", "System Properties", "LTI Systems"] },
+    { unit: "Unit 2", topic: "Z-Transform and Applications", topics: ["Z-Transform Properties", "Inverse Z-Transform", "Transfer Functions"] },
+    { unit: "Unit 3", topic: "Digital Filter Design", topics: ["FIR Filters", "IIR Filters", "Filter Specifications"] },
   ]);
 
   const getFileIcon = (type: string) => {

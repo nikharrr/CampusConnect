@@ -7,15 +7,15 @@ import { useState } from "react";
 export default function StudentInfo() {
   //todo: remove mock functionality
   const [student] = useState({
-    name: "Alex Thompson",
-    rollNo: "CS2025042",
-    email: "alex.thompson@student.university.edu",
-    phone: "+1 (555) 987-6543",
-    address: "123 University Avenue, Campus Residency, Building A-204",
+    name: "Aishwarya Deshmukh",
+    rollNo: "ENTC2025042",
+    email: "aishwarya.deshmukh@cumminscollege.in",
+    phone: "+91 98765 12345",
+    address: "MKSSS's Cummins College of Engineering for Women, Karvenagar, Pune - 411052",
     dob: "August 15, 2003",
     semester: 5,
     program: "Bachelor of Technology",
-    branch: "Computer Science Engineering",
+    branch: "Electronics and Telecommunication Engineering",
     cgpa: 8.7,
     enrollmentYear: 2023,
   });
@@ -32,7 +32,7 @@ export default function StudentInfo() {
           <CardContent className="p-6 flex flex-col items-center text-center">
             <Avatar className="w-24 h-24 mb-4">
               <AvatarFallback className="text-2xl bg-primary text-primary-foreground">
-                {student.name.split(" ").map(n => n[0]).join("")}
+                AD
               </AvatarFallback>
             </Avatar>
             <h2 className="text-2xl font-bold mb-1" data-testid="text-student-name">{student.name}</h2>
