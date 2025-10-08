@@ -1,0 +1,105 @@
+I cloned a repo that currently uses TypeScript + Vite. Convert the project to a simple JavaScript stack suitable for Replit: React (plain JS) frontend + Express (plain JS) backend. Remove Vite and TypeScript. Implement full backend functionality so every existing frontend feature has working API endpoints.
+
+Goals
+- Frontend: React (JavaScript, no TypeScript). Use Create‑React‑App (CRA) or Parcel (JS template) — no Vite.
+- Backend: Node.js + Express (plain JS, CommonJS or ESM consistently).
+- Keep changes minimal and preserve UI/UX. Implement backend endpoints that fully support the frontend features (auth, courses, assignments, students, faculty, timetable, notices, attendance, reports, uploads).
+- Default storage: in‑memory (server/storage.js) but include a simple optional switch to use a SQL DB later (use process.env.DATABASE_URL). Do not force DB setup now — in-memory must work out-of-the-box.
+- Dev workflow: "npm run dev" should start backend (nodemon) and frontend dev server concurrently on Replit. "start" should run production server serving built client (server serves client/build).
+
+Required backend endpoints (implement all)
+- Auth
+  - POST /api/auth/register {username,password,role}
+  - POST /api/auth/login {username,password}
+  - GET /api/users, GET /api/users/:id
+- Courses
+  - GET /api/courses
+  - GET /api/courses/:id
+  - POST /api/courses
+  - PUT /api/courses/:id
+  - DELETE /api/courses/:id
+- Assignments & Submissions
+  - GET /api/courses/:courseId/assignments
+  - POST /api/courses/:courseId/assignments
+  - GET /api/assignments/:id
+  - PUT /api/assignments/:id
+  - DELETE /api/assignments/:id
+  - POST /api/assignments/:id/submissions (file URL or body)
+- Students & Enrollment
+  - GET /api/students
+  - POST /api/students
+  - POST /api/courses/:courseId/enroll {studentId}
+  - GET /api/courses/:courseId/students
+- Faculty
+  - GET /api/faculty
+  - POST /api/faculty
+- Timetable
+  - GET /api/timetable
+  - POST /api/timetable
+- Notice Board
+  - GET /api/notices
+  - POST /api/notices
+  - DELETE /api/notices/:id
+- Attendance
+  - GET /api/courses/:courseId/attendance
+  - POST /api/courses/:courseId/attendance {studentId,date,status}
+- Reports
+  - GET /api/reports/grades?courseId=...
+  - GET /api/reports/attendance?studentId=...
+- Optional: file upload endpoint (POST /api/uploads) returning file_url
+
+Storage behavior
+- Continue to use server/storage.js as an in‑memory storage module exposing helpers used by routes (getUser, getUserByUsername, createUser, and general query helpers).
+- Add a small bootstrap in server/storage.js to create sample seed data for development.
+- Add a clear TODO/comments showing how to swap storage to MySQL/Postgres via process.env.DATABASE_URL.
+
+Client conversion
+- Replace TypeScript/Vite client with a plain JS React app (CRA or Parcel).
+- Rename/convert .tsx/.ts -> .jsx/.js. Remove type annotations and interfaces.
+- Update imports to remove path alias "@/..." or implement equivalent relative imports.
+- Convert key pages/components so UI calls the new API endpoints:
+  - Dashboard, Courses list, Course detail (assignments), Assignments page, Students list, Faculty, Timetable, Notice board, Attendance, Reports, Header, Sidebar.
+- Keep styling and component structure; only remove TypeScript syntax and Vite specifics.
+
+Package & scripts
+- Update root package.json:
+  - Add "dev": concurrently "nodemon server/index.js" "npm --prefix client start"
+  - "build": "npm --prefix client run build"
+  - "start": "node server/index.js" (production, serves client/build)
+  - Add dependencies: express, cors, dotenv, bcrypt, jsonwebtoken (optional), nodemon, concurrently
+- Update client/package.json to use CRA/Parcel scripts (start/build/test).
+
+Deliverables (paste file contents)
+1. server/index.js (full)
+2. server/routes.js (full)
+3. server/storage.js (full; in-memory with seed data and helper API)
+4. root package.json (show full "scripts" and "dependencies"/"devDependencies" sections)
+5. client/package.json (scripts)
+6. list of converted client files (example: client/src/index.jsx, App.jsx, converted components) — provide at least these converted files: client/src/index.jsx, client/src/App.jsx, client/src/components/DashboardTile.jsx
+7. .env.example (with PORT and optional DATABASE_URL)
+8. Short README snippet with Replit & local Windows CMD run steps:
+   - Replit: set envs if needed, press Run (replit already runs "npm run dev")
+   - Local:
+     - npm install
+     - npm run dev
+9. A checklist of remaining manual tasks (if any) like fixing path aliases or finishing component conversions.
+
+Verification steps (what I will run)
+- npm install
+- npm run dev
+- Visit the frontend URL (Replit URL or http://localhost:3000) and verify pages load
+- Exercise API endpoints (GET /api/courses, POST /api/students, POST /api/auth/register/login) and verify JSON responses
+
+Constraints & notes
+- Keep changes minimal and clearly commented where TypeScript was removed or where storage is in-memory.
+- If any automatic migration risks breaking many files, stop after server conversion and converting a representative core set of client files; provide an exact plan and checklist for the rest.
+- Use CommonJS or ESM consistently. If choosing ESM, set "type": "module" in package.json.
+- Do not introduce Vite or TypeScript back into the project.
+
+If you understand, produce the full file contents for:
+- server/index.js
+- server/routes.js
+- server/storage.js
+- root package.json (scripts & deps)
+- client/package.json (scripts)
+and a short local + Replit run guide. Proceed.
